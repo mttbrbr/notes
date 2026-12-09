@@ -12,6 +12,8 @@ const notes = defineCollection({
     excerpt: z.string().optional(),
     /** true: written but not published. */
     draft: z.boolean().default(false),
+    /** Optional tags. */
+    tags: z.array(z.string()).default([]),
   }),
 });
 

@@ -1,5 +1,5 @@
 ---
-title: "Avete mai studiato per voi stessi?"
+title: "Io e la scrittura"
 date: 2026-12-09
 tags: ["scrittura", "ai"]
 draft: false
